@@ -1,0 +1,13 @@
+.wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+.menu ul {
+  display: flex;
+  list-style: none;
+  li {
+    margin: 0 1rem;
+  }
+}

@@ -1,0 +1,10 @@
+.home-wrapper {
+  display: grid;
+  grid-template-columns: 400px 1fr;
+  gap: 2rem;
+}
+
+.home-wrapper img {
+  max-width: 100%;
+  height: auto;
+}   
